@@ -38,5 +38,5 @@ development_token = "YourDevToken"
 - `language` -> As the name implies, changes Xyn's default server language and it's terminal language.
 - `resync` -> Syncs slash commands on startup, not recommended to leave on except when actually adding new commands.
 
-If all was done correctly, when you start Xyn it will connect to Discord and your bot will just work.
+If all was done correctly, when you start Xyn through `main.py` it will connect to Discord and your instance will be online!
 
