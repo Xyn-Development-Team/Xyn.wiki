@@ -40,7 +40,7 @@ development_token = "YourDevToken"
 
 9. (Optional but recommended) Create a Python virtual environment for your instance.
 
-10. Run `pip install -r requirements.txt` to install all of Xyn's dependencies.
+10. Run `pip install -U -r requirements.txt` to install all of Xyn's dependencies.
 
 If all was done correctly, when you start Xyn through `main.py` it will connect to Discord and your instance will be online!
 
