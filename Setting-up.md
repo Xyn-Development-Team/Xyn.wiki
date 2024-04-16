@@ -3,13 +3,11 @@
 1. Clone the latest version of Xyn
 `git clone https://github.com/Xyn-Development-Team/Xyn.git`
 
-*This command will download the latest version of Xyn from our [GitHub repository](https://github.com/Xyn-Development-Team/Xyn/tree/main).*
-
 2. Go to the [Discord developer portal](https://discord.com/developers/applications)
 3. Create or use one of your applications
-4. Create a bot, in case you haven't already
+4. Create a bot for that application, in case you haven't already
 
-## You'll need the following Privileged Gateway Intents
+**You'll need the following Privileged Gateway Intents**
 - Presence Intent
 - Server Members Intent
 - Message Content Intent
