@@ -1,4 +1,4 @@
-# How to setup your Xyn instance
+# Core
 
 1. Clone the latest version of Xyn
 `git clone https://github.com/Xyn-Development-Team/Xyn.git`
