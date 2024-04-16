@@ -38,5 +38,9 @@ development_token = "YourDevToken"
 - `language` -> As the name implies, changes Xyn's default server language and it's terminal language.
 - `resync` -> Syncs slash commands on startup, not recommended to leave on except when actually adding new commands.
 
+9. (Optional but recommended) Create a Python virtual environment for your instance.
+
+10. Run `pip install -r requirements.txt` to install all of Xyn's dependencies.
+
 If all was done correctly, when you start Xyn through `main.py` it will connect to Discord and your instance will be online!
 
