@@ -1,4 +1,3 @@
-# Translation guidelines
 So you want to contribute making Xyn more accessible? **Awesome!**
 
 We ***really*** appreciate your effort and enthusiasm!!
